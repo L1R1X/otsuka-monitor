@@ -74843,12 +74843,5 @@
   }
  },
  "last_check": "2026-12-02T13:20:53+03:00",
- "pending_notifications": [
-  {
-   "text": "🆕 <b>Новые товары (1)</b>:\n\n<b>バークレイ マックスセント フラックスギル5.3インチ</b>\n⭐ рекомендует магазин\n1,287 ¥(税込)\n🏬 Kitiya\nhttps://www.kitiya.jp/?pid=191533394",
-   "delivered": [
-    "badf8a957f2f23e829ac6d32131982cd484bdf55a61b73df23713a9e036aa237"
-   ]
-  }
- ]
+ "pending_notifications": []
 }
