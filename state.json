@@ -75134,7 +75134,9 @@
  "pending_notifications": [
   {
    "text": "🆕 <b>Новые товары (3)</b>:\n\n<b>DAIWA ワブクラJr.25F SR#レッドグローライン</b>\n🎣 приманка\n1,235 ¥(税込)\n🏬 JH\nhttps://fishing-shop-jh.com/?pid=192471630\n\n<b>ロデオクラフト 子にゃんプップ #11 曇天</b>\n🎣 приманка\n1,520 ¥(税込)\n🏬 JH\nhttps://fishing-shop-jh.com/?pid=192405929\n\n<b>ロデオクラフト 子にゃんプップ #9 ゴールデントップ</b>\n🎣 приманка\n1,520 ¥(税込)\n🏬 JH\nhttps://fishing-shop-jh.com/?pid=192405924",
-   "delivered": []
+   "delivered": [
+    "badf8a957f2f23e829ac6d32131982cd484bdf55a61b73df23713a9e036aa237"
+   ]
   }
  ]
 }
