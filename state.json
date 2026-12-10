@@ -75131,14 +75131,5 @@
   }
  },
  "last_check": "2026-12-10T07:50:54+03:00",
- "pending_notifications": [
-  {
-   "text": "🆕 <b>Новые товары (1)</b>:\n\n<b>IOS FACTORY Diskレンチ DION</b>\n⭐ рекомендует магазин\n2,750 ¥(税込)\n🏬 Kitiya\nhttps://www.kitiya.jp/?pid=195174409",
-   "delivered": []
-  },
-  {
-   "text": "♻️ <b>Снова в наличии (1)</b>:\n\n<b>Dohna Uchoten Color（ドーナ有頂天カラー）</b>\n🥄 блесна\n570 ¥\n🏬 t-Route\nhttps://t-route.net/products/dohna-uchoten",
-   "delivered": []
-  }
- ]
+ "pending_notifications": []
 }
